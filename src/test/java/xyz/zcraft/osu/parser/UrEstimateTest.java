@@ -46,7 +46,7 @@ public class UrEstimateTest {
             new Model("M1", s -> 10 * fitCentered(s, false)),
             new Model("M1-T", s -> 10 * truncatedSigma(fitCentered(s, false), s.windows().getMehWindow())),
             new Model("M5", UrEstimateTest::fitMixture),
-            new Model("M5-Approx", s -> UrEstimator.estimateUR(s.windows(), s.great(), s.ok(), s.meh())),
+            new Model("M5-Approx", s -> UrEstimator.estimateUr(s.windows(), s.great(), s.ok(), s.meh())),
             new Model("M6", UrEstimateTest::estimateM6),
             new Model("M7 (df=5)", s -> 10 * fitCentered(s, true)
                     * Math.sqrt(T_DEGREES_OF_FREEDOM / (T_DEGREES_OF_FREEDOM - 2.0)))
@@ -64,8 +64,8 @@ public class UrEstimateTest {
         var windows = BeatmapAnalyzer.calculateDifficulty(score);
 
         assertEquals(214.5659, UrEstimator.estimateUr(score), 0.0001);
-        assertEquals(UrEstimator.estimateUR(windows, 795, 63, 0), UrEstimator.estimateUR(windows, 795, 63));
-        assertTrue(Double.isNaN(UrEstimator.estimateUR(windows, 795, 0, 0)));
+        assertEquals(UrEstimator.estimateUr(windows, 795, 63, 0), UrEstimator.estimateUr(windows, 795, 63));
+        assertTrue(Double.isNaN(UrEstimator.estimateUr(windows, 795, 0, 0)));
     }
 
     @Test

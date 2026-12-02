@@ -6,11 +6,11 @@ import xyz.zcraft.osu.parser.BeatmapAnalyzer;
 import xyz.zcraft.osu.parser.data.beatmap.BeatmapAttributes;
 
 public class UrEstimator {
-    public static double estimateUR(BeatmapAttributes attr, long n300, long n100) {
-        return estimateUR(attr, n300, n100, 0);
+    public static double estimateUr(BeatmapAttributes attr, long n300, long n100) {
+        return estimateUr(attr, n300, n100, 0);
     }
 
-    public static double estimateUR(BeatmapAttributes attr, long n300, long n100, long n50) {
+    public static double estimateUr(BeatmapAttributes attr, long n300, long n100, long n50) {
         if (n300 <= 0 || n100 <= 0 || n50 < 0)
             return Double.NaN;
 
@@ -46,6 +46,6 @@ public class UrEstimator {
         long n100 = score.getStatistics().getOrDefault("ok", 0L);
         long n50 = score.getStatistics().getOrDefault("meh", 0L);
 
-        return estimateUR(attr, n300, n100, n50);
+        return estimateUr(attr, n300, n100, n50);
     }
 }
