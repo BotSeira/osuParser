@@ -168,6 +168,2367 @@
           "spinnerSpin": 34
         }
       }
+    },
+    {
+      "name": "Mizuoto to Curtain [Lucid] #2617210818",
+      "beatmap": "2025942.osu",
+      "replay": "solo-replay-osu_2025942_2617210818.osr",
+      "lazer": true,
+      "scoreId": 2617210818,
+      "expected": {
+        "score": 1000450,
+        "maxCombo": 265,
+        "accuracy": 1.0,
+        "pp": 233.707,
+        "mods": [],
+        "hitResults": {
+          "perfect": 192,
+          "ok": 0,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Brazil [Atomic Scope] #3722209145",
+      "beatmap": "3745820.osu",
+      "replay": "solo-replay-osu_3745820_3722209145.osr",
+      "lazer": true,
+      "scoreId": 3722209145,
+      "expected": {
+        "score": 1247917,
+        "maxCombo": 270,
+        "accuracy": 0.991736,
+        "pp": 1329.32,
+        "mods": [
+          "DT",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 211,
+          "ok": 3,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Take a Hint feat. Victoria Justice & Elizabeth Gillies (Speed Up Ver.) [Normal] #4303848829",
+      "beatmap": "2060308.osu",
+      "replay": "solo-replay-osu_2060308_4303848829.osr",
+      "lazer": true,
+      "scoreId": 4303848829,
+      "expected": {
+        "score": 1064522,
+        "maxCombo": 219,
+        "accuracy": 0.992106,
+        "pp": 25.2342,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 128,
+          "ok": 2,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Rush [[Akito]'s Normal] #4332927325",
+      "beatmap": "4393321.osu",
+      "replay": "solo-replay-osu_4393321_4332927325.osr",
+      "lazer": true,
+      "scoreId": 4332927325,
+      "expected": {
+        "score": 999639,
+        "maxCombo": 399,
+        "accuracy": 0.971005,
+        "pp": 26.4307,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 242,
+          "ok": 14,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "over the top [astronic's normal] #4333403231",
+      "beatmap": "4337665.osu",
+      "replay": "solo-replay-osu_4337665_4333403231.osr",
+      "lazer": true,
+      "scoreId": 4333403231,
+      "expected": {
+        "score": 1011424,
+        "maxCombo": 386,
+        "accuracy": 0.974798,
+        "pp": 31.2962,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 223,
+          "ok": 10,
+          "meh": 1,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "UNFORGIVEN (feat. Nile Rodgers) [NORMAL] #4686275122",
+      "beatmap": "4722828.osu",
+      "replay": "solo-replay-osu_4722828_4686275122.osr",
+      "lazer": true,
+      "scoreId": 4686275122,
+      "expected": {
+        "score": 999925,
+        "maxCombo": 592,
+        "accuracy": 0.977688,
+        "pp": 24.0912,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 346,
+          "ok": 13,
+          "meh": 1,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "Ghost Rule [Regraz's Normal] #4686554650",
+      "beatmap": "900056.osu",
+      "replay": "solo-replay-osu_900056_4686554650.osr",
+      "lazer": true,
+      "scoreId": 4686554650,
+      "expected": {
+        "score": 1068481,
+        "maxCombo": 537,
+        "accuracy": 0.992858,
+        "pp": 24.7006,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 269,
+          "ok": 4,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "UNDEAD (TV Size) [SHDEWZ'S NORMAL] #4703901146",
+      "beatmap": "4683195.osu",
+      "replay": "solo-replay-osu_4683195_4703901146.osr",
+      "lazer": true,
+      "scoreId": 4703901146,
+      "expected": {
+        "score": 1003289,
+        "maxCombo": 282,
+        "accuracy": 0.972153,
+        "pp": 24.7656,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 190,
+          "ok": 10,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Bwa ! [Normal] #4703923491",
+      "beatmap": "2124069.osu",
+      "replay": "solo-replay-osu_2124069_4703923491.osr",
+      "lazer": true,
+      "scoreId": 4703923491,
+      "expected": {
+        "score": 1002632,
+        "maxCombo": 356,
+        "accuracy": 0.97191,
+        "pp": 23.2646,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 195,
+          "ok": 10,
+          "meh": 1,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Misery Business [Normal] #4857424563",
+      "beatmap": "4484028.osu",
+      "replay": "solo-replay-osu_4484028_4857424563.osr",
+      "lazer": true,
+      "scoreId": 4857424563,
+      "expected": {
+        "score": 962903,
+        "maxCombo": 724,
+        "accuracy": 0.958521,
+        "pp": 24.807,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 411,
+          "ok": 30,
+          "meh": 3,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "R4V3 B0Y [RenBy's N0RM4L] #5204625069",
+      "beatmap": "1039538.osu",
+      "replay": "solo-replay-osu_1039538_5204625069.osr",
+      "lazer": true,
+      "scoreId": 5204625069,
+      "expected": {
+        "score": 1064399,
+        "maxCombo": 561,
+        "accuracy": 0.991872,
+        "pp": 33.6708,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 295,
+          "ok": 5,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Electric Angel [Normal] #5271585388",
+      "beatmap": "4612548.osu",
+      "replay": "solo-replay-osu_4612548_5271585388.osr",
+      "lazer": true,
+      "scoreId": 5271585388,
+      "expected": {
+        "score": 1062852,
+        "maxCombo": 629,
+        "accuracy": 0.991581,
+        "pp": 32.7251,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 356,
+          "ok": 6,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "selfdestruct [advanced] #5271612016",
+      "beatmap": "4757621.osu",
+      "replay": "solo-replay-osu_4757621_5271612016.osr",
+      "lazer": true,
+      "scoreId": 5271612016,
+      "expected": {
+        "score": 896232,
+        "maxCombo": 453,
+        "accuracy": 0.934432,
+        "pp": 22.4809,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 277,
+          "ok": 30,
+          "meh": 5,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Colors Power ni Omakasero! [Rainbows] #5605599424",
+      "beatmap": "1595191.osu",
+      "replay": "solo-replay-osu_1595191_5605599424.osr",
+      "lazer": true,
+      "scoreId": 5605599424,
+      "expected": {
+        "score": 746671,
+        "maxCombo": 254,
+        "accuracy": 0.97862,
+        "pp": 211.454,
+        "mods": [],
+        "hitResults": {
+          "perfect": 389,
+          "ok": 13,
+          "meh": 0,
+          "miss": 2
+        }
+      }
+    },
+    {
+      "name": "Blade Dance [NiNo's Insane] #6071006978",
+      "beatmap": "1572367.osu",
+      "replay": "solo-replay-osu_1572367_6071006978.osr",
+      "lazer": true,
+      "scoreId": 6071006978,
+      "expected": {
+        "score": 867648,
+        "maxCombo": 628,
+        "accuracy": 0.956309,
+        "pp": 149.87,
+        "mods": [
+          "HR",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 534,
+          "ok": 43,
+          "meh": 0,
+          "miss": 2
+        }
+      }
+    },
+    {
+      "name": "Midnight Theater with Nagi Nemoto [Extra] #6148147745",
+      "beatmap": "4839413.osu",
+      "replay": "solo-replay-osu_4839413_6148147745.osr",
+      "lazer": true,
+      "scoreId": 6148147745,
+      "expected": {
+        "score": 575729,
+        "maxCombo": 249,
+        "accuracy": 0.927692,
+        "pp": 146.877,
+        "mods": [
+          "HR",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 599,
+          "ok": 66,
+          "meh": 1,
+          "miss": 12
+        }
+      }
+    },
+    {
+      "name": "First Rate Town [Collab Insane] #6155768092",
+      "beatmap": "4701528.osu",
+      "replay": "solo-replay-osu_4701528_6155768092.osr",
+      "lazer": true,
+      "scoreId": 6155768092,
+      "expected": {
+        "score": 795427,
+        "maxCombo": 353,
+        "accuracy": 0.957061,
+        "pp": 142.52,
+        "mods": [
+          "HR",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 418,
+          "ok": 32,
+          "meh": 0,
+          "miss": 3
+        }
+      }
+    },
+    {
+      "name": "Mockingbird [Rolling Stone] #6170046705",
+      "beatmap": "5064220.osu",
+      "replay": "solo-replay-osu_5064220_6170046705.osr",
+      "lazer": true,
+      "scoreId": 6170046705,
+      "expected": {
+        "score": 724996,
+        "maxCombo": 461,
+        "accuracy": 0.952846,
+        "pp": 143.805,
+        "mods": [
+          "HR",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 806,
+          "ok": 66,
+          "meh": 2,
+          "miss": 4
+        }
+      }
+    },
+    {
+      "name": "ne uchi (Cut Ver.) [Reform's Expert] #6175624135",
+      "beatmap": "2774812.osu",
+      "replay": "solo-replay-osu_2774812_6175624135.osr",
+      "lazer": true,
+      "scoreId": 6175624135,
+      "expected": {
+        "score": 710343,
+        "maxCombo": 211,
+        "accuracy": 0.952188,
+        "pp": 142.084,
+        "mods": [
+          "HR",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 271,
+          "ok": 16,
+          "meh": 0,
+          "miss": 7
+        }
+      }
+    },
+    {
+      "name": "AaAaAaAAaAaAAa [Reform's ExPeRT] #6262398018",
+      "beatmap": "2129145.osu",
+      "replay": "solo-replay-osu_2129145_6262398018.osr",
+      "lazer": true,
+      "scoreId": 6262398018,
+      "expected": {
+        "score": 742358,
+        "maxCombo": 397,
+        "accuracy": 0.930867,
+        "pp": 149.81,
+        "mods": [
+          "HR",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 335,
+          "ok": 44,
+          "meh": 1,
+          "miss": 3
+        }
+      }
+    },
+    {
+      "name": "Chikatto Chika Chika [Reform's Expert] #6264717241",
+      "beatmap": "1970829.osu",
+      "replay": "solo-replay-osu_1970829_6264717241.osr",
+      "lazer": true,
+      "scoreId": 6264717241,
+      "expected": {
+        "score": 807742,
+        "maxCombo": 273,
+        "accuracy": 0.943627,
+        "pp": 150.648,
+        "mods": [
+          "HR",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 234,
+          "ok": 24,
+          "meh": 0,
+          "miss": 2
+        }
+      }
+    },
+    {
+      "name": "DORAEMON [Cuddle] #6489458323",
+      "beatmap": "1783812.osu",
+      "replay": "solo-replay-osu_1783812_6489458323.osr",
+      "lazer": true,
+      "scoreId": 6489458323,
+      "expected": {
+        "score": 663343,
+        "maxCombo": 224,
+        "accuracy": 0.927926,
+        "pp": 144.72,
+        "mods": [
+          "HR",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 298,
+          "ok": 31,
+          "meh": 3,
+          "miss": 5
+        }
+      }
+    },
+    {
+      "name": "PADORU / PADORU [SMOKELIND's Expert] #6711399664",
+      "beatmap": "2222862.osu",
+      "replay": "solo-replay-osu_2222862_6711399664.osr",
+      "lazer": true,
+      "scoreId": 6711399664,
+      "expected": {
+        "score": 589948,
+        "maxCombo": 102,
+        "accuracy": 0.907212,
+        "pp": 103.672,
+        "mods": [],
+        "hitResults": {
+          "perfect": 97,
+          "ok": 14,
+          "meh": 1,
+          "miss": 3
+        }
+      }
+    },
+    {
+      "name": "R4V3 B0Y [3XTR4] #6723224295",
+      "beatmap": "1027542.osu",
+      "replay": "solo-replay-osu_1027542_6723224295.osr",
+      "lazer": true,
+      "scoreId": 6723224295,
+      "expected": {
+        "score": 554551,
+        "maxCombo": 243,
+        "accuracy": 0.931604,
+        "pp": 102.616,
+        "mods": [],
+        "hitResults": {
+          "perfect": 523,
+          "ok": 53,
+          "meh": 6,
+          "miss": 5
+        }
+      }
+    },
+    {
+      "name": "Take a Hint feat. Victoria Justice & Elizabeth Gillies (Nightcore & Cut Ver.) [Ram's Expert] #6744260320",
+      "beatmap": "4903515.osu",
+      "replay": "solo-replay-osu_4903515_6744260320.osr",
+      "lazer": true,
+      "scoreId": 6744260320,
+      "expected": {
+        "score": 808676,
+        "maxCombo": 234,
+        "accuracy": 0.933977,
+        "pp": 102.531,
+        "mods": [],
+        "hitResults": {
+          "perfect": 158,
+          "ok": 16,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Remote Control [Max Control!] #6750996847",
+      "beatmap": "774965.osu",
+      "replay": "solo-replay-osu_774965_6750996847.osr",
+      "lazer": true,
+      "scoreId": 6750996847,
+      "expected": {
+        "score": 524120,
+        "maxCombo": 250,
+        "accuracy": 0.930512,
+        "pp": 141.713,
+        "mods": [
+          "HR",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 1042,
+          "ok": 104,
+          "meh": 5,
+          "miss": 22
+        }
+      }
+    },
+    {
+      "name": "Dandelions (Sped Up & Cut Ver.) [Wishin' You were Mine] #6770356669",
+      "beatmap": "3967210.osu",
+      "replay": "solo-replay-osu_3967210_6770356669.osr",
+      "lazer": true,
+      "scoreId": 6770356669,
+      "expected": {
+        "score": 886204,
+        "maxCombo": 321,
+        "accuracy": 0.959178,
+        "pp": 88.2985,
+        "mods": [],
+        "hitResults": {
+          "perfect": 208,
+          "ok": 16,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "New Darling [namriee's extra] #6782049831",
+      "beatmap": "5577805.osu",
+      "replay": "solo-replay-osu_5577805_6782049831.osr",
+      "lazer": true,
+      "scoreId": 6782049831,
+      "expected": {
+        "score": 755790,
+        "maxCombo": 536,
+        "accuracy": 0.979339,
+        "pp": 211.621,
+        "mods": [],
+        "hitResults": {
+          "perfect": 707,
+          "ok": 15,
+          "meh": 0,
+          "miss": 3
+        }
+      }
+    },
+    {
+      "name": "Renatus [Insane] #6810726164",
+      "beatmap": "557821.osu",
+      "replay": "solo-replay-osu_557821_6810726164.osr",
+      "lazer": true,
+      "scoreId": 6810726164,
+      "expected": {
+        "score": 956845,
+        "maxCombo": 1273,
+        "accuracy": 0.993889,
+        "pp": 201.611,
+        "mods": [],
+        "hitResults": {
+          "perfect": 890,
+          "ok": 6,
+          "meh": 0,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "Asymmetry [Guycat's Extra] #6853501520",
+      "beatmap": "698252.osu",
+      "replay": "solo-replay-osu_698252_6853501520.osr",
+      "lazer": true,
+      "scoreId": 6853501520,
+      "expected": {
+        "score": 781300,
+        "maxCombo": 1141,
+        "accuracy": 0.97675,
+        "pp": 213.582,
+        "mods": [],
+        "hitResults": {
+          "perfect": 1148,
+          "ok": 38,
+          "meh": 0,
+          "miss": 2
+        }
+      }
+    },
+    {
+      "name": "We Won't Be Alone (feat. Laura Brehm) [DavidEd's Insane] #6871757345",
+      "beatmap": "866938.osu",
+      "replay": "solo-replay-osu_866938_6871757345.osr",
+      "lazer": true,
+      "scoreId": 6871757345,
+      "expected": {
+        "score": 909151,
+        "maxCombo": 853,
+        "accuracy": 0.970829,
+        "pp": 93.9301,
+        "mods": [],
+        "hitResults": {
+          "perfect": 551,
+          "ok": 28,
+          "meh": 1,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "starly (slowed down & cut ver.) [expert] #6878721516",
+      "beatmap": "5246696.osu",
+      "replay": "solo-replay-osu_5246696_6878721516.osr",
+      "lazer": true,
+      "scoreId": 6878721516,
+      "expected": {
+        "score": 638665,
+        "maxCombo": 181,
+        "accuracy": 0.958108,
+        "pp": 102.911,
+        "mods": [],
+        "hitResults": {
+          "perfect": 229,
+          "ok": 10,
+          "meh": 0,
+          "miss": 5
+        }
+      }
+    },
+    {
+      "name": "hate the way you love me (nightcore & cut ver.) [ram's extra] #6883451870",
+      "beatmap": "5440869.osu",
+      "replay": "solo-replay-osu_5440869_6883451870.osr",
+      "lazer": true,
+      "scoreId": 6883451870,
+      "expected": {
+        "score": 958284,
+        "maxCombo": 345,
+        "accuracy": 0.986285,
+        "pp": 207.827,
+        "mods": [],
+        "hitResults": {
+          "perfect": 220,
+          "ok": 5,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Granat [Extra] #6888295846",
+      "beatmap": "1059388.osu",
+      "replay": "solo-replay-osu_1059388_6888295846.osr",
+      "lazer": true,
+      "scoreId": 6888295846,
+      "expected": {
+        "score": 876278,
+        "maxCombo": 241,
+        "accuracy": 0.955619,
+        "pp": 138.329,
+        "mods": [],
+        "hitResults": {
+          "perfect": 172,
+          "ok": 14,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Tool [Harumi's Insane] #6908641185",
+      "beatmap": "5582508.osu",
+      "replay": "solo-replay-osu_5582508_6908641185.osr",
+      "lazer": true,
+      "scoreId": 6908641185,
+      "expected": {
+        "score": 975398,
+        "maxCombo": 181,
+        "accuracy": 0.992644,
+        "pp": 102.078,
+        "mods": [],
+        "hitResults": {
+          "perfect": 135,
+          "ok": 1,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Age Of Reason [FCL's Insane] #6916998868",
+      "beatmap": "943270.osu",
+      "replay": "solo-replay-osu_943270_6916998868.osr",
+      "lazer": true,
+      "scoreId": 6916998868,
+      "expected": {
+        "score": 607643,
+        "maxCombo": 155,
+        "accuracy": 0.958406,
+        "pp": 88.2938,
+        "mods": [],
+        "hitResults": {
+          "perfect": 356,
+          "ok": 19,
+          "meh": 0,
+          "miss": 5
+        }
+      }
+    },
+    {
+      "name": "Determinate (Nightcore & Cut Ver.) [Fearless Rockstar] #6938189674",
+      "beatmap": "5279580.osu",
+      "replay": "solo-replay-osu_5279580_6938189674.osr",
+      "lazer": true,
+      "scoreId": 6938189674,
+      "expected": {
+        "score": 548480,
+        "maxCombo": 86,
+        "accuracy": 0.902003,
+        "pp": 140.941,
+        "mods": [
+          "HR",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 168,
+          "ok": 22,
+          "meh": 0,
+          "miss": 8
+        }
+      }
+    },
+    {
+      "name": "Tougetsu, Rinzen ni Kisu. [Touch Your Dreams] #6961362181",
+      "beatmap": "2923009.osu",
+      "replay": "solo-replay-osu_2923009_6961362181.osr",
+      "lazer": true,
+      "scoreId": 6961362181,
+      "expected": {
+        "score": 963259,
+        "maxCombo": 905,
+        "accuracy": 0.987496,
+        "pp": 229.924,
+        "mods": [],
+        "hitResults": {
+          "perfect": 593,
+          "ok": 14,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Looping the Rooms feat. Hatsune Miku [Laurier's Insane] #6963819211",
+      "beatmap": "5542525.osu",
+      "replay": "solo-replay-osu_5542525_6963819211.osr",
+      "lazer": true,
+      "scoreId": 6963819211,
+      "expected": {
+        "score": 887653,
+        "maxCombo": 687,
+        "accuracy": 0.960727,
+        "pp": 102.02,
+        "mods": [],
+        "hitResults": {
+          "perfect": 444,
+          "ok": 32,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Looping the Rooms feat. Hatsune Miku [Kuru! Kuru! Kuru! Kuru!] #6996536576",
+      "beatmap": "5542524.osu",
+      "replay": "solo-replay-osu_5542524_6996536576.osr",
+      "lazer": true,
+      "scoreId": 6996536576,
+      "expected": {
+        "score": 699302,
+        "maxCombo": 467,
+        "accuracy": 0.940841,
+        "pp": 122.04,
+        "mods": [],
+        "hitResults": {
+          "perfect": 501,
+          "ok": 47,
+          "meh": 1,
+          "miss": 3
+        }
+      }
+    },
+    {
+      "name": "Mizuoto to Curtain [Lucid] #6996618839",
+      "beatmap": "2025942.osu",
+      "replay": "solo-replay-osu_2025942_6996618839.osr",
+      "lazer": true,
+      "scoreId": 6996618839,
+      "expected": {
+        "score": 740577,
+        "maxCombo": 142,
+        "accuracy": 0.959982,
+        "pp": 155.443,
+        "mods": [],
+        "hitResults": {
+          "perfect": 179,
+          "ok": 12,
+          "meh": 0,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "Lucky (Nightcore & Cut Ver.) [Insane] #7001743864",
+      "beatmap": "5448865.osu",
+      "replay": "solo-replay-osu_5448865_7001743864.osr",
+      "lazer": true,
+      "scoreId": 7001743864,
+      "expected": {
+        "score": 1053137,
+        "maxCombo": 219,
+        "accuracy": 0.987075,
+        "pp": 202.181,
+        "mods": [
+          "DT"
+        ],
+        "hitResults": {
+          "perfect": 184,
+          "ok": 3,
+          "meh": 0,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "starly (slowed down & cut ver.) [reform's another] #7007992650",
+      "beatmap": "5255486.osu",
+      "replay": "solo-replay-osu_5255486_7007992650.osr",
+      "lazer": true,
+      "scoreId": 7007992650,
+      "expected": {
+        "score": 746494,
+        "maxCombo": 244,
+        "accuracy": 0.972146,
+        "pp": 86.9278,
+        "mods": [],
+        "hitResults": {
+          "perfect": 211,
+          "ok": 7,
+          "meh": 0,
+          "miss": 3
+        }
+      }
+    },
+    {
+      "name": "U make my heart beat fast! (feat. Hatsune Miku) [elzix's insane <3] #7008453802",
+      "beatmap": "5155838.osu",
+      "replay": "solo-replay-osu_5155838_7008453802.osr",
+      "lazer": true,
+      "scoreId": 7008453802,
+      "expected": {
+        "score": 1144692,
+        "maxCombo": 231,
+        "accuracy": 0.962718,
+        "pp": 208.386,
+        "mods": [
+          "DT",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 153,
+          "ok": 11,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "On My Own [Yamicchi's Insane] #7015291473",
+      "beatmap": "1074427.osu",
+      "replay": "solo-replay-osu_1074427_7015291473.osr",
+      "lazer": true,
+      "scoreId": 7015291473,
+      "expected": {
+        "score": 842662,
+        "maxCombo": 511,
+        "accuracy": 0.958148,
+        "pp": 103.097,
+        "mods": [],
+        "hitResults": {
+          "perfect": 346,
+          "ok": 24,
+          "meh": 1,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "Raccoon City (ft. Veela) [Deadly] #7015717078",
+      "beatmap": "1531603.osu",
+      "replay": "solo-replay-osu_1531603_7015717078.osr",
+      "lazer": true,
+      "scoreId": 7015717078,
+      "expected": {
+        "score": 748947,
+        "maxCombo": 806,
+        "accuracy": 0.94141,
+        "pp": 94.3055,
+        "mods": [],
+        "hitResults": {
+          "perfect": 649,
+          "ok": 66,
+          "meh": 2,
+          "miss": 2
+        }
+      }
+    },
+    {
+      "name": "Usagi Flap [Kyuuchie's Insane] #7016881564",
+      "beatmap": "4244903.osu",
+      "replay": "solo-replay-osu_4244903_7016881564.osr",
+      "lazer": true,
+      "scoreId": 7016881564,
+      "expected": {
+        "score": 887950,
+        "maxCombo": 572,
+        "accuracy": 0.960094,
+        "pp": 93.4857,
+        "mods": [],
+        "hitResults": {
+          "perfect": 378,
+          "ok": 28,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "The Journey (feat. Veela) [Plaudible's Another] #7068934806",
+      "beatmap": "1630671.osu",
+      "replay": "solo-replay-osu_1630671_7068934806.osr",
+      "lazer": true,
+      "scoreId": 7068934806,
+      "expected": {
+        "score": 671334,
+        "maxCombo": 250,
+        "accuracy": 0.9284,
+        "pp": 91.7738,
+        "mods": [],
+        "hitResults": {
+          "perfect": 256,
+          "ok": 36,
+          "meh": 1,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "R [Insane] #7093132681",
+      "beatmap": "1961963.osu",
+      "replay": "solo-replay-osu_1961963_7093132681.osr",
+      "lazer": true,
+      "scoreId": 7093132681,
+      "expected": {
+        "score": 897931,
+        "maxCombo": 1280,
+        "accuracy": 0.986508,
+        "pp": 188.148,
+        "mods": [],
+        "hitResults": {
+          "perfect": 1024,
+          "ok": 22,
+          "meh": 0,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "Goodbye [Goodbye] #7165748784",
+      "beatmap": "577427.osu",
+      "replay": "solo-replay-osu_577427_7165748784.osr",
+      "lazer": true,
+      "scoreId": 7165748784,
+      "expected": {
+        "score": 1244034,
+        "maxCombo": 692,
+        "accuracy": 0.990638,
+        "pp": 221.244,
+        "mods": [
+          "DT",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 465,
+          "ok": 8,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Bluenation [Eden] #7174285783",
+      "beatmap": "5349820.osu",
+      "replay": "solo-replay-osu_5349820_7174285783.osr",
+      "lazer": true,
+      "scoreId": 7174285783,
+      "expected": {
+        "score": 736816,
+        "maxCombo": 1366,
+        "accuracy": 0.975041,
+        "pp": 225.703,
+        "mods": [],
+        "hitResults": {
+          "perfect": 1447,
+          "ok": 55,
+          "meh": 0,
+          "miss": 5
+        }
+      }
+    },
+    {
+      "name": "Umitsuki [Hard] #7180849256",
+      "beatmap": "5215440.osu",
+      "replay": "solo-replay-osu_5215440_7180849256.osr",
+      "lazer": true,
+      "scoreId": 7180849256,
+      "expected": {
+        "score": 932216,
+        "maxCombo": 567,
+        "accuracy": 0.980744,
+        "pp": 202.021,
+        "mods": [
+          "DT"
+        ],
+        "hitResults": {
+          "perfect": 710,
+          "ok": 19,
+          "meh": 2,
+          "miss": 2
+        }
+      }
+    },
+    {
+      "name": "Daidai Genome [Insane] #7184683263",
+      "beatmap": "519080.osu",
+      "replay": "solo-replay-osu_519080_7184683263.osr",
+      "lazer": true,
+      "scoreId": 7184683263,
+      "expected": {
+        "score": 923886,
+        "maxCombo": 371,
+        "accuracy": 0.976137,
+        "pp": 257.056,
+        "mods": [
+          "DT"
+        ],
+        "hitResults": {
+          "perfect": 479,
+          "ok": 11,
+          "meh": 1,
+          "miss": 4
+        }
+      }
+    },
+    {
+      "name": "Cybernecia Catharsis [Another] #7210063812",
+      "beatmap": "4752137.osu",
+      "replay": "solo-replay-osu_4752137_7210063812.osr",
+      "lazer": true,
+      "scoreId": 7210063812,
+      "expected": {
+        "score": 966211,
+        "maxCombo": 765,
+        "accuracy": 0.976551,
+        "pp": 211.46,
+        "mods": [
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 531,
+          "ok": 19,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Lucky (Nightcore & Cut Ver.) [Another] #7210146336",
+      "beatmap": "5444904.osu",
+      "replay": "solo-replay-osu_5444904_7210146336.osr",
+      "lazer": true,
+      "scoreId": 7210146336,
+      "expected": {
+        "score": 1054152,
+        "maxCombo": 224,
+        "accuracy": 0.980724,
+        "pp": 241.913,
+        "mods": [
+          "DT",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 195,
+          "ok": 4,
+          "meh": 0,
+          "miss": 2
+        }
+      }
+    },
+    {
+      "name": "Show [Hard] #7228924929",
+      "beatmap": "4349851.osu",
+      "replay": "solo-replay-osu_4349851_7228924929.osr",
+      "lazer": true,
+      "scoreId": 7228924929,
+      "expected": {
+        "score": 1160974,
+        "maxCombo": 880,
+        "accuracy": 0.968812,
+        "pp": 151.62,
+        "mods": [
+          "DT",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 497,
+          "ok": 25,
+          "meh": 1,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Blame Brett (Sped Up Ver.) [Kumocha's Expert] #7238255170",
+      "beatmap": "5517387.osu",
+      "replay": "solo-replay-osu_5517387_7238255170.osr",
+      "lazer": true,
+      "scoreId": 7238255170,
+      "expected": {
+        "score": 948405,
+        "maxCombo": 666,
+        "accuracy": 0.989964,
+        "pp": 268.352,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 566,
+          "ok": 9,
+          "meh": 0,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "You and aIzu [Allegrissimo's Signal] #7240908568",
+      "beatmap": "5698292.osu",
+      "replay": "solo-replay-osu_5698292_7240908568.osr",
+      "lazer": true,
+      "scoreId": 7240908568,
+      "expected": {
+        "score": 784658,
+        "maxCombo": 606,
+        "accuracy": 0.984054,
+        "pp": 242.027,
+        "mods": [],
+        "hitResults": {
+          "perfect": 637,
+          "ok": 11,
+          "meh": 0,
+          "miss": 2
+        }
+      }
+    },
+    {
+      "name": "Fuwari [Pepekcz's Expert] #7241024213",
+      "beatmap": "4130854.osu",
+      "replay": "solo-replay-osu_4130854_7241024213.osr",
+      "lazer": true,
+      "scoreId": 7241024213,
+      "expected": {
+        "score": 956885,
+        "maxCombo": 673,
+        "accuracy": 0.99122,
+        "pp": 233.241,
+        "mods": [],
+        "hitResults": {
+          "perfect": 595,
+          "ok": 7,
+          "meh": 0,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "Path to glory (Game Ver.) [Scarlet Vision] #7249241595",
+      "beatmap": "4834210.osu",
+      "replay": "solo-replay-osu_4834210_7249241595.osr",
+      "lazer": true,
+      "scoreId": 7249241595,
+      "expected": {
+        "score": 1036030,
+        "maxCombo": 610,
+        "accuracy": 0.983023,
+        "pp": 312.032,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 406,
+          "ok": 13,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "FLOP ERA [OnLoong's Expert] #7283351616",
+      "beatmap": "5350214.osu",
+      "replay": "solo-replay-osu_5350214_7283351616.osr",
+      "lazer": true,
+      "scoreId": 7283351616,
+      "expected": {
+        "score": 849486,
+        "maxCombo": 670,
+        "accuracy": 0.983695,
+        "pp": 226.196,
+        "mods": [
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 670,
+          "ok": 12,
+          "meh": 1,
+          "miss": 3
+        }
+      }
+    },
+    {
+      "name": "Cirno no Perfect Sansuu Kyoushitsu [N a s y a's Extra] #7286782359",
+      "beatmap": "854824.osu",
+      "replay": "solo-replay-osu_854824_7286782359.osr",
+      "lazer": true,
+      "scoreId": 7286782359,
+      "expected": {
+        "score": 660259,
+        "maxCombo": 375,
+        "accuracy": 0.956228,
+        "pp": 154.485,
+        "mods": [],
+        "hitResults": {
+          "perfect": 617,
+          "ok": 30,
+          "meh": 7,
+          "miss": 5
+        }
+      }
+    },
+    {
+      "name": "Croatian Rhapsody [Presto] #7291882432",
+      "beatmap": "1778453.osu",
+      "replay": "solo-replay-osu_1778453_7291882432.osr",
+      "lazer": true,
+      "scoreId": 7291882432,
+      "expected": {
+        "score": 695554,
+        "maxCombo": 461,
+        "accuracy": 0.96577,
+        "pp": 270.734,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 855,
+          "ok": 39,
+          "meh": 0,
+          "miss": 7
+        }
+      }
+    },
+    {
+      "name": "O108ROCKET (feat. Neko Hacker) [Collab Extra] #7298694242",
+      "beatmap": "5169058.osu",
+      "replay": "solo-replay-osu_5169058_7298694242.osr",
+      "lazer": true,
+      "scoreId": 7298694242,
+      "expected": {
+        "score": 713894,
+        "maxCombo": 509,
+        "accuracy": 0.988764,
+        "pp": 212.901,
+        "mods": [],
+        "hitResults": {
+          "perfect": 814,
+          "ok": 8,
+          "meh": 0,
+          "miss": 5
+        }
+      }
+    },
+    {
+      "name": "Dear <3 My Friend [Hard] #7329197863",
+      "beatmap": "5411022.osu",
+      "replay": "solo-replay-osu_5411022_7329197863.osr",
+      "lazer": true,
+      "scoreId": 7329197863,
+      "expected": {
+        "score": 1198388,
+        "maxCombo": 861,
+        "accuracy": 0.991495,
+        "pp": 234.395,
+        "mods": [
+          "DT"
+        ],
+        "hitResults": {
+          "perfect": 533,
+          "ok": 8,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Kawaikute Gomen [Satellite's Hard? w] #7330108428",
+      "beatmap": "3926418.osu",
+      "replay": "solo-replay-osu_3926418_7330108428.osr",
+      "lazer": true,
+      "scoreId": 7330108428,
+      "expected": {
+        "score": 1179048,
+        "maxCombo": 1096,
+        "accuracy": 0.985752,
+        "pp": 218.425,
+        "mods": [
+          "DT"
+        ],
+        "hitResults": {
+          "perfect": 686,
+          "ok": 16,
+          "meh": 2,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Bam Bam [Dom vs. Ciyus Miapah : Rastafara Trip Flavor] #7334632920",
+      "beatmap": "4224032.osu",
+      "replay": "solo-replay-osu_4224032_7334632920.osr",
+      "lazer": true,
+      "scoreId": 7334632920,
+      "expected": {
+        "score": 961111,
+        "maxCombo": 3012,
+        "accuracy": 0.999289,
+        "pp": 1310.05,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 3263,
+          "ok": 0,
+          "meh": 0,
+          "miss": 2
+        }
+      }
+    },
+    {
+      "name": "Third Eye ya! [tetetete den den den den] #7336473213",
+      "beatmap": "553854.osu",
+      "replay": "solo-replay-osu_553854_7336473213.osr",
+      "lazer": true,
+      "scoreId": 7336473213,
+      "expected": {
+        "score": 882824,
+        "maxCombo": 1010,
+        "accuracy": 0.986867,
+        "pp": 228.767,
+        "mods": [
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 1030,
+          "ok": 18,
+          "meh": 0,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "Path to glory (Game Ver.) [No. 999] #7337400388",
+      "beatmap": "4834218.osu",
+      "replay": "solo-replay-osu_4834218_7337400388.osr",
+      "lazer": true,
+      "scoreId": 7337400388,
+      "expected": {
+        "score": 929879,
+        "maxCombo": 501,
+        "accuracy": 0.983054,
+        "pp": 298.46,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 429,
+          "ok": 12,
+          "meh": 0,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "And He Shut His Eyes in Anguish [O'Evil King Ekthelion] #7341243655",
+      "beatmap": "5556876.osu",
+      "replay": "solo-replay-osu_5556876_7341243655.osr",
+      "lazer": true,
+      "scoreId": 7341243655,
+      "expected": {
+        "score": 755229,
+        "maxCombo": 965,
+        "accuracy": 0.993079,
+        "pp": 1375.07,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 2632,
+          "ok": 16,
+          "meh": 0,
+          "miss": 6
+        }
+      }
+    },
+    {
+      "name": "The Eye Of Eternity [Greater than Gods] #7346217987",
+      "beatmap": "5774158.osu",
+      "replay": "solo-replay-osu_5774158_7346217987.osr",
+      "lazer": true,
+      "scoreId": 7346217987,
+      "expected": {
+        "score": 988924,
+        "maxCombo": 4094,
+        "accuracy": 0.996285,
+        "pp": 1572.26,
+        "mods": [],
+        "hitResults": {
+          "perfect": 2838,
+          "ok": 18,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Sweets Weekend [Sweet Neko] #7356670498",
+      "beatmap": "848345.osu",
+      "replay": "solo-replay-osu_848345_7356670498.osr",
+      "lazer": true,
+      "scoreId": 7356670498,
+      "expected": {
+        "score": 924679,
+        "maxCombo": 376,
+        "accuracy": 0.990598,
+        "pp": 278.178,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 386,
+          "ok": 5,
+          "meh": 0,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "Wu Xuan Lan [Zekks' Insane] #7357188821",
+      "beatmap": "1736730.osu",
+      "replay": "solo-replay-osu_1736730_7357188821.osr",
+      "lazer": true,
+      "scoreId": 7357188821,
+      "expected": {
+        "score": 1070889,
+        "maxCombo": 528,
+        "accuracy": 0.980861,
+        "pp": 188.11,
+        "mods": [
+          "HR",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 324,
+          "ok": 12,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Ringo Uri no Utakata Shoujo [Transience] #7362383677",
+      "beatmap": "1204162.osu",
+      "replay": "solo-replay-osu_1204162_7362383677.osr",
+      "lazer": true,
+      "scoreId": 7362383677,
+      "expected": {
+        "score": 715002,
+        "maxCombo": 738,
+        "accuracy": 0.987748,
+        "pp": 226.861,
+        "mods": [],
+        "hitResults": {
+          "perfect": 1115,
+          "ok": 10,
+          "meh": 0,
+          "miss": 6
+        }
+      }
+    },
+    {
+      "name": "Naze? Nazo?! ANSWER [Hard ft. fnayR] #7382885593",
+      "beatmap": "5605189.osu",
+      "replay": "solo-replay-osu_5605189_7382885593.osr",
+      "lazer": true,
+      "scoreId": 7382885593,
+      "expected": {
+        "score": 1202104,
+        "maxCombo": 1058,
+        "accuracy": 0.99198,
+        "pp": 203.973,
+        "mods": [
+          "DT"
+        ],
+        "hitResults": {
+          "perfect": 645,
+          "ok": 10,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "KIZUNA MUSIC [Trust] #7390127369",
+      "beatmap": "2935781.osu",
+      "replay": "solo-replay-osu_2935781_7390127369.osr",
+      "lazer": true,
+      "scoreId": 7390127369,
+      "expected": {
+        "score": 648564,
+        "maxCombo": 590,
+        "accuracy": 0.952756,
+        "pp": 267.416,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 1217,
+          "ok": 90,
+          "meh": 4,
+          "miss": 9
+        }
+      }
+    },
+    {
+      "name": "Yoru no Jihanki [This Song is About Two Girls Next to a Vending Machine] #7396549436",
+      "beatmap": "3851337.osu",
+      "replay": "solo-replay-osu_3851337_7396549436.osr",
+      "lazer": true,
+      "scoreId": 7396549436,
+      "expected": {
+        "score": 683856,
+        "maxCombo": 301,
+        "accuracy": 0.977228,
+        "pp": 224.649,
+        "mods": [
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 781,
+          "ok": 18,
+          "meh": 0,
+          "miss": 7
+        }
+      }
+    },
+    {
+      "name": "Ren'ai Strategic [Hard] #7418384770",
+      "beatmap": "4748104.osu",
+      "replay": "solo-replay-osu_4748104_7418384770.osr",
+      "lazer": true,
+      "scoreId": 7418384770,
+      "expected": {
+        "score": 1053700,
+        "maxCombo": 800,
+        "accuracy": 0.991971,
+        "pp": 212.571,
+        "mods": [
+          "DT"
+        ],
+        "hitResults": {
+          "perfect": 679,
+          "ok": 9,
+          "meh": 0,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "Part Of Me (Whippa Hardstyle Remix) [Hard] #7429130452",
+      "beatmap": "4600487.osu",
+      "replay": "solo-replay-osu_4600487_7429130452.osr",
+      "lazer": true,
+      "scoreId": 7429130452,
+      "expected": {
+        "score": 1204614,
+        "maxCombo": 574,
+        "accuracy": 0.992985,
+        "pp": 214.383,
+        "mods": [
+          "DT"
+        ],
+        "hitResults": {
+          "perfect": 385,
+          "ok": 5,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Yoru no Jihanki [This Song is About Two Girls Next to a Vending Machine] #7437128226",
+      "beatmap": "3851337.osu",
+      "replay": "solo-replay-osu_3851337_7437128226.osr",
+      "lazer": true,
+      "scoreId": 7437128226,
+      "expected": {
+        "score": 771370,
+        "maxCombo": 335,
+        "accuracy": 0.986376,
+        "pp": 270.964,
+        "mods": [
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 790,
+          "ok": 13,
+          "meh": 0,
+          "miss": 3
+        }
+      }
+    },
+    {
+      "name": "Harebare Fanfare [Kanui's Insane] #7442741028",
+      "beatmap": "4613517.osu",
+      "replay": "solo-replay-osu_4613517_7442741028.osr",
+      "lazer": true,
+      "scoreId": 7442741028,
+      "expected": {
+        "score": 780385,
+        "maxCombo": 271,
+        "accuracy": 0.972285,
+        "pp": 223.356,
+        "mods": [
+          "DT"
+        ],
+        "hitResults": {
+          "perfect": 643,
+          "ok": 10,
+          "meh": 0,
+          "miss": 11
+        }
+      }
+    },
+    {
+      "name": "RuLe (Cut Ver.) [ANARCHY] #7479635319",
+      "beatmap": "5731825.osu",
+      "replay": "solo-replay-osu_5731825_7479635319.osr",
+      "lazer": true,
+      "scoreId": 7479635319,
+      "expected": {
+        "score": 954519,
+        "maxCombo": 346,
+        "accuracy": 0.960945,
+        "pp": 1434.94,
+        "mods": [
+          "HR",
+          "DT",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 377,
+          "ok": 21,
+          "meh": 0,
+          "miss": 6
+        }
+      }
+    },
+    {
+      "name": "BUG [vastly's Paranoia Extra] #7494683060",
+      "beatmap": "4277364.osu",
+      "replay": "solo-replay-osu_4277364_7494683060.osr",
+      "lazer": true,
+      "scoreId": 7494683060,
+      "expected": {
+        "score": 842683,
+        "maxCombo": 660,
+        "accuracy": 0.970947,
+        "pp": 237.005,
+        "mods": [
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 644,
+          "ok": 26,
+          "meh": 0,
+          "miss": 2
+        }
+      }
+    },
+    {
+      "name": "Evil Tower 2 [Difficult] #7554905157",
+      "beatmap": "392637.osu",
+      "replay": "solo-replay-osu_392637_7554905157.osr",
+      "lazer": true,
+      "scoreId": 7554905157,
+      "expected": {
+        "score": 943470,
+        "maxCombo": 507,
+        "accuracy": 0.959408,
+        "pp": 200.425,
+        "mods": [
+          "HR",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 387,
+          "ok": 28,
+          "meh": 0,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "Nounai Disco [Spotlight] #7563177254",
+      "beatmap": "5100445.osu",
+      "replay": "solo-replay-osu_5100445_7563177254.osr",
+      "lazer": true,
+      "scoreId": 7563177254,
+      "expected": {
+        "score": 995012,
+        "maxCombo": 1120,
+        "accuracy": 0.991512,
+        "pp": 213.593,
+        "mods": [
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 856,
+          "ok": 10,
+          "meh": 1,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "Nail Gun [fumo] #7563525891",
+      "beatmap": "5211256.osu",
+      "replay": "solo-replay-osu_5211256_7563525891.osr",
+      "lazer": true,
+      "scoreId": 7563525891,
+      "expected": {
+        "score": 848024,
+        "maxCombo": 676,
+        "accuracy": 0.984388,
+        "pp": 1597.33,
+        "mods": [
+          "DT",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 1111,
+          "ok": 11,
+          "meh": 0,
+          "miss": 12
+        }
+      }
+    },
+    {
+      "name": "Kimi to Dareka no Yasashisa ni [Affection] #7578005603",
+      "beatmap": "596161.osu",
+      "replay": "solo-replay-osu_596161_7578005603.osr",
+      "lazer": true,
+      "scoreId": 7578005603,
+      "expected": {
+        "score": 931997,
+        "maxCombo": 518,
+        "accuracy": 0.965327,
+        "pp": 225.421,
+        "mods": [
+          "DT"
+        ],
+        "hitResults": {
+          "perfect": 607,
+          "ok": 33,
+          "meh": 3,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "Sweets Weekend [Insane] #7578418975",
+      "beatmap": "834587.osu",
+      "replay": "solo-replay-osu_834587_7578418975.osr",
+      "lazer": true,
+      "scoreId": 7578418975,
+      "expected": {
+        "score": 895748,
+        "maxCombo": 244,
+        "accuracy": 0.976277,
+        "pp": 223.004,
+        "mods": [
+          "DT"
+        ],
+        "hitResults": {
+          "perfect": 306,
+          "ok": 7,
+          "meh": 0,
+          "miss": 3
+        }
+      }
+    },
+    {
+      "name": "MONSTER [EXPERT] #7591449412",
+      "beatmap": "1400686.osu",
+      "replay": "solo-replay-osu_1400686_7591449412.osr",
+      "lazer": true,
+      "scoreId": 7591449412,
+      "expected": {
+        "score": 588501,
+        "maxCombo": 244,
+        "accuracy": 0.915234,
+        "pp": 87.4826,
+        "mods": [],
+        "hitResults": {
+          "perfect": 293,
+          "ok": 46,
+          "meh": 1,
+          "miss": 3
+        }
+      }
+    },
+    {
+      "name": "Make a Move (Speed Up Ver.) [Expert] #7591461572",
+      "beatmap": "1610022.osu",
+      "replay": "solo-replay-osu_1610022_7591461572.osr",
+      "lazer": true,
+      "scoreId": 7591461572,
+      "expected": {
+        "score": 520913,
+        "maxCombo": 123,
+        "accuracy": 0.864843,
+        "pp": 73.924,
+        "mods": [],
+        "hitResults": {
+          "perfect": 136,
+          "ok": 31,
+          "meh": 3,
+          "miss": 4
+        }
+      }
+    },
+    {
+      "name": "Make a Move (Speed Up Ver.) [Insane] #7591479577",
+      "beatmap": "1613232.osu",
+      "replay": "solo-replay-osu_1613232_7591479577.osr",
+      "lazer": true,
+      "scoreId": 7591479577,
+      "expected": {
+        "score": 472669,
+        "maxCombo": 122,
+        "accuracy": 0.817304,
+        "pp": 85.2952,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 107,
+          "ok": 45,
+          "meh": 4,
+          "miss": 2
+        }
+      }
+    },
+    {
+      "name": "Make a Move (Speed Up Ver.) [NiNo's Insane] #7591493284",
+      "beatmap": "1614054.osu",
+      "replay": "solo-replay-osu_1614054_7591493284.osr",
+      "lazer": true,
+      "scoreId": 7591493284,
+      "expected": {
+        "score": 453141,
+        "maxCombo": 248,
+        "accuracy": 0.682915,
+        "pp": 76.9977,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 82,
+          "ok": 93,
+          "meh": 6,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Watashi no Tenshi feat. Narumi Sena (CV: Amamiya Sora) (Cut Ver.) [MajK00's Insane] #7646571127",
+      "beatmap": "4013078.osu",
+      "replay": "solo-replay-osu_4013078_7646571127.osr",
+      "lazer": true,
+      "scoreId": 7646571127,
+      "expected": {
+        "score": 1003515,
+        "maxCombo": 287,
+        "accuracy": 0.982658,
+        "pp": 255.514,
+        "mods": [
+          "DT"
+        ],
+        "hitResults": {
+          "perfect": 293,
+          "ok": 5,
+          "meh": 0,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "Hero [Extra] #7673367214",
+      "beatmap": "1968836.osu",
+      "replay": "solo-replay-osu_1968836_7673367214.osr",
+      "lazer": true,
+      "scoreId": 7673367214,
+      "expected": {
+        "score": 467038,
+        "maxCombo": 114,
+        "accuracy": 0.895919,
+        "pp": 95.0609,
+        "mods": [],
+        "hitResults": {
+          "perfect": 286,
+          "ok": 50,
+          "meh": 0,
+          "miss": 8
+        }
+      }
+    },
+    {
+      "name": "color [Waiting in the Rain] #7673499610",
+      "beatmap": "817174.osu",
+      "replay": "solo-replay-osu_817174_7673499610.osr",
+      "lazer": true,
+      "scoreId": 7673499610,
+      "expected": {
+        "score": 452081,
+        "maxCombo": 248,
+        "accuracy": 0.825286,
+        "pp": 92.8958,
+        "mods": [
+          "HR",
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 276,
+          "ok": 93,
+          "meh": 18,
+          "miss": 5
+        }
+      }
+    },
+    {
+      "name": "Senka Ryouran [Chocopikel] #7698842254",
+      "beatmap": "193523.osu",
+      "replay": "solo-replay-osu_193523_7698842254.osr",
+      "lazer": true,
+      "scoreId": 7698842254,
+      "expected": {
+        "score": 1028156,
+        "maxCombo": 510,
+        "accuracy": 0.975,
+        "pp": 202.232,
+        "mods": [
+          "DT"
+        ],
+        "hitResults": {
+          "perfect": 411,
+          "ok": 18,
+          "meh": 0,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "Science (feat. Kasane Teto SV) [kowari's Extra] #7727151895",
+      "beatmap": "5291208.osu",
+      "replay": "solo-replay-osu_5291208_7727151895.osr",
+      "lazer": true,
+      "scoreId": 7727151895,
+      "expected": {
+        "score": 833176,
+        "maxCombo": 614,
+        "accuracy": 0.985074,
+        "pp": 288.145,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 764,
+          "ok": 14,
+          "meh": 0,
+          "miss": 4
+        }
+      }
+    },
+    {
+      "name": "We Won't Be Alone (feat. Laura Brehm) [Hikaru's Rose Extra] #7737556392",
+      "beatmap": "1231520.osu",
+      "replay": "solo-replay-osu_1231520_7737556392.osr",
+      "lazer": true,
+      "scoreId": 7737556392,
+      "expected": {
+        "score": 426232,
+        "maxCombo": 226,
+        "accuracy": 0.893257,
+        "pp": 91.3916,
+        "mods": [],
+        "hitResults": {
+          "perfect": 661,
+          "ok": 116,
+          "meh": 1,
+          "miss": 17
+        }
+      }
+    },
+    {
+      "name": "Colorful Minutes [Extreme] #7789198364",
+      "beatmap": "281500.osu",
+      "replay": "solo-replay-osu_281500_7789198364.osr",
+      "lazer": true,
+      "scoreId": 7789198364,
+      "expected": {
+        "score": 1141414,
+        "maxCombo": 433,
+        "accuracy": 0.976665,
+        "pp": 225.645,
+        "mods": [
+          "DT"
+        ],
+        "hitResults": {
+          "perfect": 299,
+          "ok": 10,
+          "meh": 0,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Remember When (Push Rewind) (Nightcore & Cut Ver.) [Insane] #7791247274",
+      "beatmap": "5096642.osu",
+      "replay": "solo-replay-osu_5096642_7791247274.osr",
+      "lazer": true,
+      "scoreId": 7791247274,
+      "expected": {
+        "score": 1044839,
+        "maxCombo": 220,
+        "accuracy": 0.95892,
+        "pp": 210.745,
+        "mods": [
+          "DT"
+        ],
+        "hitResults": {
+          "perfect": 158,
+          "ok": 7,
+          "meh": 0,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "crossing field [Insane] #7791465653",
+      "beatmap": "198171.osu",
+      "replay": "solo-replay-osu_198171_7791465653.osr",
+      "lazer": true,
+      "scoreId": 7791465653,
+      "expected": {
+        "score": 513967,
+        "maxCombo": 622,
+        "accuracy": 0.893678,
+        "pp": 74.2171,
+        "mods": [],
+        "hitResults": {
+          "perfect": 703,
+          "ok": 139,
+          "meh": 6,
+          "miss": 6
+        }
+      }
+    },
+    {
+      "name": "Okaerinasai (tomatomerde Remix) [Return] #7811940300",
+      "beatmap": "936406.osu",
+      "replay": "solo-replay-osu_936406_7811940300.osr",
+      "lazer": true,
+      "scoreId": 7811940300,
+      "expected": {
+        "score": 894983,
+        "maxCombo": 1279,
+        "accuracy": 0.977106,
+        "pp": 267.596,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 1229,
+          "ok": 47,
+          "meh": 2,
+          "miss": 1
+        }
+      }
+    },
+    {
+      "name": "JOINT [Burning Flame] #7817745550",
+      "beatmap": "3612055.osu",
+      "replay": "solo-replay-osu_3612055_7817745550.osr",
+      "lazer": true,
+      "scoreId": 7817745550,
+      "expected": {
+        "score": 952672,
+        "maxCombo": 1227,
+        "accuracy": 0.974987,
+        "pp": 305.055,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 1007,
+          "ok": 34,
+          "meh": 5,
+          "miss": 3
+        }
+      }
+    },
+    {
+      "name": "EXPOSE 'Burn out!!!' [LIVERMORIUM'S INSANE] #7892705591",
+      "beatmap": "3191485.osu",
+      "replay": "solo-replay-osu_3191485_7892705591.osr",
+      "lazer": true,
+      "scoreId": 7892705591,
+      "expected": {
+        "score": 991716,
+        "maxCombo": 1440,
+        "accuracy": 0.984869,
+        "pp": 223.642,
+        "mods": [
+          "HD"
+        ],
+        "hitResults": {
+          "perfect": 934,
+          "ok": 21,
+          "meh": 1,
+          "miss": 0
+        }
+      }
+    },
+    {
+      "name": "Summertime Record [Extra] #7897988984",
+      "beatmap": "5139657.osu",
+      "replay": "solo-replay-osu_5139657_7897988984.osr",
+      "lazer": true,
+      "scoreId": 7897988984,
+      "expected": {
+        "score": 808851,
+        "maxCombo": 640,
+        "accuracy": 0.973203,
+        "pp": 278.207,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 987,
+          "ok": 39,
+          "meh": 1,
+          "miss": 4
+        }
+      }
+    },
+    {
+      "name": "fantastic dreamer [Meg's Extra] #7919479607",
+      "beatmap": "885257.osu",
+      "replay": "solo-replay-osu_885257_7919479607.osr",
+      "lazer": true,
+      "scoreId": 7919479607,
+      "expected": {
+        "score": 476320,
+        "maxCombo": 197,
+        "accuracy": 0.892329,
+        "pp": 70.9872,
+        "mods": [],
+        "hitResults": {
+          "perfect": 322,
+          "ok": 53,
+          "meh": 0,
+          "miss": 12
+        }
+      }
+    },
+    {
+      "name": "fantastic dreamer [Kisses' Insane] #7919497325",
+      "beatmap": "967248.osu",
+      "replay": "solo-replay-osu_967248_7919497325.osr",
+      "lazer": true,
+      "scoreId": 7919497325,
+      "expected": {
+        "score": 516673,
+        "maxCombo": 516,
+        "accuracy": 0.914503,
+        "pp": 74.4902,
+        "mods": [],
+        "hitResults": {
+          "perfect": 787,
+          "ok": 106,
+          "meh": 7,
+          "miss": 10
+        }
+      }
+    },
+    {
+      "name": "Window View feat. Kasane Teto SV [MrTerror's Extra] #7919505226",
+      "beatmap": "5670157.osu",
+      "replay": "solo-replay-osu_5670157_7919505226.osr",
+      "lazer": true,
+      "scoreId": 7919505226,
+      "expected": {
+        "score": 353130,
+        "maxCombo": 263,
+        "accuracy": 0.808724,
+        "pp": 73.9847,
+        "mods": [],
+        "hitResults": {
+          "perfect": 363,
+          "ok": 153,
+          "meh": 7,
+          "miss": 10
+        }
+      }
+    },
+    {
+      "name": "Tao Hua Xiao [Insane] #7938298051",
+      "beatmap": "2274675.osu",
+      "replay": "solo-replay-osu_2274675_7938298051.osr",
+      "lazer": true,
+      "scoreId": 7938298051,
+      "expected": {
+        "score": 845942,
+        "maxCombo": 381,
+        "accuracy": 0.968867,
+        "pp": 203.336,
+        "mods": [
+          "DT"
+        ],
+        "hitResults": {
+          "perfect": 614,
+          "ok": 22,
+          "meh": 0,
+          "miss": 7
+        }
+      }
+    },
+    {
+      "name": "Ai no Scenario [jieusieu's Solution] #7976885551",
+      "beatmap": "633519.osu",
+      "replay": "solo-replay-osu_633519_7976885551.osr",
+      "lazer": true,
+      "scoreId": 7976885551,
+      "expected": {
+        "score": 1002072,
+        "maxCombo": 555,
+        "accuracy": 0.971824,
+        "pp": 295.008,
+        "mods": [
+          "HR"
+        ],
+        "hitResults": {
+          "perfect": 334,
+          "ok": 18,
+          "meh": 0,
+          "miss": 0
+        }
+      }
     }
   ]
 }

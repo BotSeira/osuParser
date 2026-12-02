@@ -6,7 +6,7 @@
 
     <groupId>com.github.BotSeira</groupId>
     <artifactId>osuParser</artifactId>
-    <version>v1.8.0</version>
+    <version>v1.8.1</version>
 
     <properties>
         <maven.compiler.source>25</maven.compiler.source>
@@ -54,6 +54,13 @@
     </build>
 
     <dependencies>
+        <!-- Source: https://mvnrepository.com/artifact/org.apache.commons/commons-math3 -->
+        <dependency>
+            <groupId>org.apache.commons</groupId>
+            <artifactId>commons-math3</artifactId>
+            <version>3.6.1</version>
+        </dependency>
+
         <dependency>
             <groupId>com.github.BotSeira</groupId>
             <artifactId>osuModel</artifactId>

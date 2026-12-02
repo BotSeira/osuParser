@@ -717,7 +717,9 @@ public class ReplayAnalyzer {
         return new SliderTiming(beatLength, velocityMultiplier);
     }
 
-    /** Duration in the beatmap/replay clock, including all repeats and inherited SV. */
+    /**
+     * Duration in the beatmap/replay clock, including all repeats and inherited SV.
+     */
     public static double sliderDuration(OsuBeatmap beatmap, HitObject slider) {
         return sliderNodes(beatmap, slider).stream().mapToDouble(SliderNode::eventTime).max()
                 .orElse(slider.getTime()) - slider.getTime();
@@ -1059,7 +1061,9 @@ public class ReplayAnalyzer {
         }
     }
 
-    /** Shared arc-length geometry for replay judging and full playfield rendering. */
+    /**
+     * Shared arc-length geometry for replay judging and full playfield rendering.
+     */
     public static final class SliderPath {
         private final List<Point> points = new ArrayList<>();
         private final List<Double> cumulativeLength = new ArrayList<>();
