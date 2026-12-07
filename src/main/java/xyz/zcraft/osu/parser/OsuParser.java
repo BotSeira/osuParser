@@ -125,6 +125,8 @@ public class OsuParser {
              final RosuFFI.Performance perf = new RosuFFI.Performance();
              final RosuFFI.Mods mods = toRosuMods(score.getMods())
         ) {
+            perf.lazer(score.getBuildId() != null);
+
             perf.mods(mods);
 
             perf.accuracy(score.getAccuracy() * 100);
