@@ -10,8 +10,11 @@ import java.util.Set;
 import java.util.regex.Pattern;
 
 @Builder
-public record MapConditions(String mods, Double accuracy,
-                            Integer great, Integer ok, Integer meh, Integer misses, Integer combo, boolean fc) {
+public record MapConditions(
+        String mods, Double accuracy,
+        Integer great, Integer ok, Integer meh, Integer misses,
+        Integer combo, boolean fc
+) {
     private static final Pattern ACC = Pattern.compile("(\\d+(?:\\.\\d+)?)%");
     private static final Pattern COUNT = Pattern.compile("(\\d+)(great|ok|meh|miss|misses|x|combo)");
     private static final Set<String> MODS;
@@ -109,6 +112,10 @@ public record MapConditions(String mods, Double accuracy,
             throw new IllegalArgumentException("FC/PF condition mismatch");
     }
 
-    public record Resolved(int great, int ok, int meh, int misses, int combo, double accuracy) {
+    public static MapConditions fcWithAcc(double accuracy) {
+        return MapConditions.builder()
+                .fc(true)
+                .accuracy(accuracy)
+                .build();
     }
 }

@@ -16,6 +16,7 @@ import xyz.zcraft.osu.parser.data.replay.ReplayAnalyze;
 import xyz.zcraft.osu.parser.data.replay.WdPerform;
 import xyz.zcraft.osu.parser.exception.AnalyzeException;
 import xyz.zcraft.osu.parser.exception.CalculationException;
+import xyz.zcraft.osu.parser.exception.ParseException;
 
 import java.nio.file.Path;
 import java.time.Duration;
@@ -113,17 +114,19 @@ public class OsuParser {
         return new WdPerform(wd.start(), wd.end(), wd.pp(), acc, wd.pp() * Math.pow(acc, 3));
     }
 
-    public static ScoreAttributes getScoreAttributes(Path beatmapPath, MapConditions conditions) throws CalculationException {
+    public static ScoreAttributes getScoreAttributes(Path beatmapPath, MapConditions conditions) throws CalculationException, ParseException {
+        return getScoreAttributes(BeatmapParser.parseBeatmap(beatmapPath), conditions);
+    }
+
+    public static ScoreAttributes getScoreAttributes(OsuBeatmap osuBeatmap, MapConditions conditions) throws CalculationException {
         var parsedMods = ModSettings.parse(conditions.mods());
         boolean isLazer = parsedMods.stream().noneMatch(mod -> "CL".equals(mod.getAcronym())
                 && (mod.getSettings() == null || !Boolean.FALSE.equals(mod.getSettings().get("no_slider_head_accuracy"))));
 
-        try (var map = new RosuFFI.Beatmap(beatmapPath.toAbsolutePath().toString());
+        try (var map = new RosuFFI.Beatmap(osuBeatmap.toBeatmapString().getBytes());
              var mods = toRosuMods(parsedMods);
              var diff = new RosuFFI.Difficulty();
              var perf = new RosuFFI.Performance()) {
-
-            final OsuBeatmap osuBeatmap = BeatmapParser.parseBeatmap(beatmapPath);
 
             if (map.mode() != RosuFFI.Mode.Osu)
                 throw new IllegalArgumentException("Only std beatmaps are supported");
