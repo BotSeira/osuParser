@@ -18,27 +18,27 @@ public record BeatmapPp(
         double choke95
 ) {
     public static BeatmapPp calculate(RosuFFI.Beatmap rosuBeatmap, RosuFFI.Performance perf) {
-        perf.accuracy(98.0);
+        perf.accuracy(0.98);
         perf.misses(0);
         var calc = perf.calculate(rosuBeatmap);
         final double ppFc98 = calc.asOsu().pp;
 
-        perf.accuracy(95.0);
+        perf.accuracy(0.95);
         perf.misses(0);
         calc = perf.calculate(rosuBeatmap);
         final double ppFc95 = calc.asOsu().pp;
 
-        perf.accuracy(98.0);
+        perf.accuracy(0.98);
         perf.misses(1);
         calc = perf.calculate(rosuBeatmap);
         final double ppChoke98 = calc.asOsu().pp;
 
-        perf.accuracy(95.0);
+        perf.accuracy(0.95);
         perf.misses(1);
         calc = perf.calculate(rosuBeatmap);
         final double ppChoke95 = calc.asOsu().pp;
 
-        perf.accuracy(100.0);
+        perf.accuracy(1.0);
         perf.misses(0);
         calc = perf.calculate(rosuBeatmap);
         final double ppSs = calc.asOsu().pp;

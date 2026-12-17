@@ -267,7 +267,7 @@ public class BeatmapAnalyzer {
             final BeatmapPp beatmapPp = BeatmapPp.calculate(rosuBeatmap, perf);
             final double bpm = BeatmapAnalyzer.calculateBpm(beatmap);
 
-            perf.accuracy(100.0);
+            perf.accuracy(1.0);
             perf.misses(0);
             var calc = perf.calculate(rosuBeatmap);
 

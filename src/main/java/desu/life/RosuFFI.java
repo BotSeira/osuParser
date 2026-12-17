@@ -380,7 +380,7 @@ public final class RosuFFI {
         public void passedObjects(long v){RosuNative.performance_passed_objects(context(),(int)v);} public void legacyTotalScore(long v){RosuNative.performance_legacy_total_score(context(),(int)v);}
         public void clockRate(double v){RosuNative.performance_clock_rate(context(),v);} public void ar(float v){RosuNative.performance_ar(context(),v);}
         public void cs(float v){RosuNative.performance_cs(context(),v);} public void hp(float v){RosuNative.performance_hp(context(),v);} public void od(float v){RosuNative.performance_od(context(),v);}
-        public void hardrockOffsets(boolean v){RosuNative.performance_hardrock_offsets(context(),v);} public void accuracy(double v){RosuNative.performance_accuracy(context(),v);}
+        public void hardrockOffsets(boolean v){RosuNative.performance_hardrock_offsets(context(),v);} public void accuracy(double v){RosuNative.performance_accuracy(context(),v * 100);}
         public void misses(long v){RosuNative.performance_misses(context(),(int)v);} public void combo(long v){RosuNative.performance_combo(context(),(int)v);}
         public void hitResultPriority(HitResultPriority v){RosuNative.performance_hitresult_priority(context(),v.value);} public void lazer(boolean v){RosuNative.performance_lazer(context(),v);}
         public void largeTickHits(long v){RosuNative.performance_large_tick_hits(context(),(int)v);} public void smallTickHits(long v){RosuNative.performance_small_tick_hits(context(),(int)v);}

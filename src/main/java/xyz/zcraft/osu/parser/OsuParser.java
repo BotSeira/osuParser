@@ -65,7 +65,7 @@ public class OsuParser {
 
             perf.mods(mods);
 
-            perf.accuracy(score.getAccuracy() * 100);
+            perf.accuracy(score.getAccuracy());
             perf.n300(score.getStatistics().getOrDefault("great", 0L));
             perf.n100(score.getStatistics().getOrDefault("ok", 0L));
             perf.n50(score.getStatistics().getOrDefault("meh", 0L));
@@ -161,7 +161,7 @@ public class OsuParser {
             var perfAttrRaw = perf.calculate(attr).asOsu();
             var stateRaw = perf.generateState(attr);
 
-            double accuracy = 100 * RosuFFI.calculateAccuracy(
+            double accuracy = RosuFFI.calculateAccuracy(
                     stateRaw, attr,
                     isLazer ? RosuFFI.OsuScoreOrigin.WithSliderAcc : RosuFFI.OsuScoreOrigin.Stable
             );

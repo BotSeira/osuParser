@@ -3,6 +3,7 @@ package xyz.zcraft.osu.parser.data;
 import lombok.Builder;
 import xyz.zcraft.osu.model.ModSettings;
 
+import java.math.BigDecimal;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Locale;
@@ -40,8 +41,8 @@ public record MapConditions(
             String key;
             if (acc.matches()) {
                 key = "ACC";
-                accuracy = Double.parseDouble(acc.group(1));
-                if (!Double.isFinite(accuracy) || accuracy < 0 || accuracy > 100)
+                accuracy = new BigDecimal(acc.group(1)).movePointLeft(2).doubleValue();
+                if (!Double.isFinite(accuracy) || accuracy < 0 || accuracy > 1)
                     throw new IllegalArgumentException("Accuracy should be between 0 and 100");
             } else if (value.matches()) {
                 int number;
@@ -83,10 +84,10 @@ public record MapConditions(
         if ((mods.contains("SD") || mods.contains("PF")) && miss > 0)
             throw new IllegalArgumentException("SD/PF mod condition mismatch");
 
-        if (mods.contains("PF") && ((accuracy != null && accuracy < 100) || (ok != null && ok > 0) || (meh != null && meh > 0)))
+        if (mods.contains("PF") && ((accuracy != null && accuracy < 1) || (ok != null && ok > 0) || (meh != null && meh > 0)))
             throw new IllegalArgumentException("PF mod condition mismatch");
 
-        if (accuracy != null && accuracy == 100 && (miss > 0 || (ok != null && ok > 0) || (meh != null && meh > 0)))
+        if (accuracy != null && accuracy == 1 && (miss > 0 || (ok != null && ok > 0) || (meh != null && meh > 0)))
             throw new IllegalArgumentException("Accuracy condition mismatch");
 
         return new MapConditions(mods, accuracy, great, ok, meh, misses, combo, fc);
