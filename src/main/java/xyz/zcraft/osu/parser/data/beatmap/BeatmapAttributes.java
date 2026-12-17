@@ -1,12 +1,23 @@
 package xyz.zcraft.osu.parser.data.beatmap;
 
+import com.google.gson.annotations.SerializedName;
+
+/**
+ * Beatmap basic attributes (on a specific mod set)
+ * @param cs Circle Size
+ * @param od Overall Difficulty
+ * @param ar Approach Rate
+ * @param hp HP Drain
+ * @param originalOd The original OD before modded
+ * @param clockRate The clock rate on the mod set
+ */
 public record BeatmapAttributes(
         double cs,
         double od,
         double ar,
         double hp,
-        double originalOd,
-        double clockRate
+        @SerializedName("original_od") double originalOd,
+        @SerializedName("clock_rate") double clockRate
 ) {
     public double getCircleRadiusInPixel() {
         return 54.4 - 4.48 * cs;

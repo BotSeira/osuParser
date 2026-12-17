@@ -8,10 +8,7 @@ import xyz.zcraft.osu.model.BeatmapExtended;
 import xyz.zcraft.osu.model.Mod;
 import xyz.zcraft.osu.model.ModSettings;
 import xyz.zcraft.osu.model.Score;
-import xyz.zcraft.osu.parser.data.beatmap.BeatmapAttributes;
-import xyz.zcraft.osu.parser.data.beatmap.HitObject;
-import xyz.zcraft.osu.parser.data.beatmap.OsuBeatmap;
-import xyz.zcraft.osu.parser.data.beatmap.WindowDifficulty;
+import xyz.zcraft.osu.parser.data.beatmap.*;
 import xyz.zcraft.osu.parser.exception.AnalyzeException;
 
 import java.time.Duration;
@@ -19,6 +16,8 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+
+import static xyz.zcraft.osu.parser.OsuParser.toRosuMods;
 
 
 public class BeatmapAnalyzer {
@@ -74,7 +73,7 @@ public class BeatmapAnalyzer {
                     desu.life.RosuFFI.Beatmap beatmap = new desu.life.RosuFFI.Beatmap(str.getBytes());
                     desu.life.RosuFFI.Difficulty diff = new desu.life.RosuFFI.Difficulty();
                     desu.life.RosuFFI.Performance performance = new RosuFFI.Performance();
-                    RosuFFI.Mods rosuMods = OsuParser.toRosuMods(mods)
+                    RosuFFI.Mods rosuMods = toRosuMods(mods)
             ) {
                 diff.mods(rosuMods);
                 performance.mods(rosuMods);
@@ -252,5 +251,43 @@ public class BeatmapAnalyzer {
         int hitLengthSeconds = (int) Math.round((baseHitLengthMs / 1000.0));
 
         return new ImmutablePair<>(totalLengthSeconds, hitLengthSeconds);
+    }
+
+    public static BeatmapSpecs calculateProperties(OsuBeatmap beatmap, String mod) throws AnalyzeException {
+        return calculateProperties(beatmap, ModSettings.parse(mod));
+    }
+
+    public static BeatmapSpecs calculateProperties(OsuBeatmap beatmap, List<Mod> modList) throws AnalyzeException {
+        try (final var rosuBeatmap = new RosuFFI.Beatmap(beatmap.toBeatmapString().getBytes());
+             final var perf = new RosuFFI.Performance();
+             final var mods = toRosuMods(modList)
+        ) {
+            perf.mods(mods);
+
+            final BeatmapPp beatmapPp = BeatmapPp.calculate(rosuBeatmap, perf);
+            final double bpm = BeatmapAnalyzer.calculateBpm(beatmap);
+
+            perf.accuracy(100.0);
+            perf.misses(0);
+            var calc = perf.calculate(rosuBeatmap);
+
+            final var diffAttrRaw = calc.asOsu().difficulty;
+            final var diffAttr = DifficultyAttributes.fromRosu(diffAttrRaw);
+
+            final var mapAttr = BeatmapAnalyzer.calculateDifficulty(beatmap, modList);
+
+            final var lengths = BeatmapAnalyzer.calculateLengths(beatmap);
+            final var totalLenRaw = lengths.getKey();
+            final var lengthRaw = lengths.getValue();
+
+            double rate = ModSettings.clockRate(modList);
+
+            return new BeatmapSpecs(
+                    bpm * rate, lengthRaw / rate, totalLenRaw / rate,
+                    mapAttr, diffAttr, beatmapPp, modList
+            );
+        } catch (Exception e) {
+            throw new AnalyzeException("Failed to calculate difficulty spec for beatmap", e);
+        }
     }
 }

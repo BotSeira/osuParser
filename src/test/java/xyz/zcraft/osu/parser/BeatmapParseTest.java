@@ -2,6 +2,7 @@ package xyz.zcraft.osu.parser;
 
 import module java.base;
 import org.junit.jupiter.api.Test;
+import xyz.zcraft.osu.parser.data.beatmap.BeatmapSpecs;
 import xyz.zcraft.osu.parser.data.beatmap.OsuBeatmap;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -39,6 +40,7 @@ public class BeatmapParseTest {
     }
 
     @Test
+    @Deprecated
     void diffTest() throws Exception {
         Path beatmapPath = getRes("beatmaps/1961963.osu");
 
@@ -47,9 +49,9 @@ public class BeatmapParseTest {
         final Long beatmapId = osuBeatmap.getBeatmapId();
         assertEquals(1961963, beatmapId);
 
-        final var diff = OsuParser.getDiffSpecForMap(osuBeatmap, "");
+        final BeatmapSpecs properties = BeatmapAnalyzer.calculateProperties(osuBeatmap, "");
 
-        assertEquals(5.38, diff.getStar(), 0.01);
+        assertEquals(5.38, properties.difficulty().starRating(), 0.01);
     }
 
     @Test

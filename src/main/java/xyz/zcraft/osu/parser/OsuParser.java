@@ -2,19 +2,22 @@ package xyz.zcraft.osu.parser;
 
 import com.google.gson.Gson;
 import desu.life.RosuFFI;
-import org.apache.commons.lang3.tuple.Pair;
 import xyz.zcraft.osu.model.Mod;
 import xyz.zcraft.osu.model.ModSettings;
 import xyz.zcraft.osu.model.Score;
+import xyz.zcraft.osu.parser.data.MapConditions;
 import xyz.zcraft.osu.parser.data.PerformanceAttributes;
-import xyz.zcraft.osu.parser.data.beatmap.DiffSpec;
+import xyz.zcraft.osu.parser.data.ScoreAttributes;
+import xyz.zcraft.osu.parser.data.ScoreState;
 import xyz.zcraft.osu.parser.data.beatmap.DifficultyAttributes;
 import xyz.zcraft.osu.parser.data.beatmap.OsuBeatmap;
 import xyz.zcraft.osu.parser.data.beatmap.WindowDifficulty;
 import xyz.zcraft.osu.parser.data.replay.ReplayAnalyze;
 import xyz.zcraft.osu.parser.data.replay.WdPerform;
 import xyz.zcraft.osu.parser.exception.AnalyzeException;
+import xyz.zcraft.osu.parser.exception.CalculationException;
 
+import java.nio.file.Path;
 import java.time.Duration;
 import java.util.Comparator;
 import java.util.List;
@@ -25,74 +28,6 @@ public class OsuParser {
 
     public static RosuFFI.Mods toRosuMods(List<Mod> mods) {
         return RosuFFI.Mods.fromJson(GSON.toJson(mods == null ? List.of() : mods), RosuFFI.Mode.Osu, true);
-    }
-
-    public static DiffSpec getDiffSpecForMap(OsuBeatmap beatmap, String mod) throws AnalyzeException {
-        return getDiffSpecForMods(beatmap, ModSettings.parse(mod));
-    }
-
-    public static DiffSpec getDiffSpecForMods(OsuBeatmap beatmap, List<Mod> modList) throws AnalyzeException {
-        String mod = ModSettings.format(modList);
-        try (final RosuFFI.Beatmap rosuBeatmap = new RosuFFI.Beatmap(beatmap.toBeatmapString().getBytes());
-             final RosuFFI.Performance perf = new RosuFFI.Performance();
-             final RosuFFI.Mods mods = toRosuMods(modList)
-        ) {
-            final DiffSpec diffSpec = new DiffSpec();
-
-            perf.mods(mods);
-
-            perf.accuracy(98.0);
-            perf.misses(0);
-
-            var calc = perf.calculate(rosuBeatmap);
-            diffSpec.setPpFC(calc.asOsu().pp);
-
-            perf.accuracy(95.0);
-
-            calc = perf.calculate(rosuBeatmap);
-            diffSpec.setPp95(calc.asOsu().pp);
-
-            perf.accuracy(100.0);
-            perf.misses(0);
-
-            calc = perf.calculate(rosuBeatmap);
-            diffSpec.setPpSS(calc.asOsu().pp);
-
-            final var scoreState = perf.generateState(rosuBeatmap);
-
-            final var attr = calc.asOsu().difficulty;
-            diffSpec.setAim(attr.aim);
-            diffSpec.setSpeed(attr.speed);
-            diffSpec.setReading(attr.reading);
-
-            diffSpec.setBpm(BeatmapAnalyzer.calculateBpm(beatmap));
-
-            final Pair<Integer, Integer> lengths = BeatmapAnalyzer.calculateLengths(beatmap);
-
-            diffSpec.setTotalLength(lengths.getKey());
-            diffSpec.setLength(lengths.getValue());
-
-            diffSpec.setStar(calc.asOsu().difficulty.stars);
-
-            if (mod != null && !mod.isEmpty()) {
-                diffSpec.setModStr(mod);
-                diffSpec.setModded(true);
-            }
-
-            double rate = ModSettings.clockRate(modList);
-            diffSpec.setBpm(diffSpec.getBpm() * rate);
-            diffSpec.setLength(diffSpec.getLength() / rate);
-            diffSpec.setTotalLength(diffSpec.getTotalLength() / rate);
-
-            diffSpec.setMods(modList);
-            diffSpec.setMaxCombo(scoreState.max_combo);
-
-            diffSpec.setDifficulty(BeatmapAnalyzer.calculateDifficulty(beatmap, modList));
-
-            return diffSpec;
-        } catch (Exception e) {
-            throw new AnalyzeException("Failed to calculate difficulty spec for beatmap", e);
-        }
     }
 
     public static int getModBits(Mod mod) {
@@ -136,15 +71,9 @@ public class OsuParser {
             perf.misses(score.getStatistics().getOrDefault("miss", 0L));
 
             var calc = perf.calculate(rosuBeatmap);
+            var rosu = calc.asOsu();
 
-            final RosuFFI.OsuPerformanceAttributes rosu = calc.asOsu();
-
-            return new PerformanceAttributes(
-                    rosu.pp_aim, rosu.pp_speed, rosu.pp_acc, rosu.pp_flashlight, rosu.pp_reading,
-                    rosu.effective_miss_count, rosu.speed_deviation.some, rosu.combo_based_estimated_miss_count,
-                    rosu.score_based_estimated_miss_count.some, rosu.aim_estimated_slider_breaks, rosu.speed_estimated_slider_breaks,
-                    rosu.pp
-            );
+            return PerformanceAttributes.fromRosu(rosu);
         } catch (RosuFFI.FFIException e) {
             throw new AnalyzeException("Failed to calculate ScorePerfAttr", e);
         }
@@ -159,13 +88,7 @@ public class OsuParser {
             final var calc = diff.calculate(rosuBeatmap);
             final var rosu = calc.asOsu();
 
-            return new DifficultyAttributes(
-                    rosu.stars, rosu.max_combo, rosu.aim, rosu.aim_difficult_slider_count,
-                    rosu.speed, rosu.speed_note_count, rosu.reading, rosu.slider_factor,
-                    rosu.aim_top_weighted_slider_factor, rosu.speed_top_weighted_slider_factor, rosu.aim_difficult_strain_count,
-                    rosu.speed_difficult_strain_count, rosu.reading_difficult_note_count, rosu.nested_score_per_object,
-                    rosu.legacy_score_base_multiplier, rosu.maximum_legacy_combo_score
-            );
+            return DifficultyAttributes.fromRosu(rosu);
         } catch (RosuFFI.FFIException e) {
             throw new AnalyzeException("Failed to calculate BeatmapDiffAttr", e);
         }
@@ -188,5 +111,64 @@ public class OsuParser {
     private static WdPerform calculatePerform(ReplayAnalyze ra, WindowDifficulty wd) {
         final double acc = ReplayAnalyzer.calculateWindowAccuracy(ra, wd.start(), wd.end());
         return new WdPerform(wd.start(), wd.end(), wd.pp(), acc, wd.pp() * Math.pow(acc, 3));
+    }
+
+    public static ScoreAttributes getScoreAttributes(Path beatmapPath, MapConditions conditions) throws CalculationException {
+        var parsedMods = ModSettings.parse(conditions.mods());
+        boolean isLazer = parsedMods.stream().noneMatch(mod -> "CL".equals(mod.getAcronym())
+                && (mod.getSettings() == null || !Boolean.FALSE.equals(mod.getSettings().get("no_slider_head_accuracy"))));
+
+        try (var map = new RosuFFI.Beatmap(beatmapPath.toAbsolutePath().toString());
+             var mods = toRosuMods(parsedMods);
+             var diff = new RosuFFI.Difficulty();
+             var perf = new RosuFFI.Performance()) {
+
+            final OsuBeatmap osuBeatmap = BeatmapParser.parseBeatmap(beatmapPath);
+
+            if (map.mode() != RosuFFI.Mode.Osu)
+                throw new IllegalArgumentException("Only std beatmaps are supported");
+
+            diff.mods(mods);
+            diff.lazer(isLazer);
+
+            var attr = diff.calculate(map);
+            var diffAttrRaw = diff.calculate(map).asOsu();
+
+            final var diffAttr = DifficultyAttributes.fromRosu(diffAttrRaw);
+
+            conditions.validate(
+                    diffAttrRaw.n_circles + diffAttrRaw.n_sliders + diffAttrRaw.n_spinners,
+                    diffAttrRaw.max_combo
+            );
+
+            perf.mods(mods);
+            perf.lazer(isLazer);
+
+            if (conditions.accuracy() != null) perf.accuracy(conditions.accuracy());
+            if (conditions.great() != null) perf.n300(conditions.great());
+            if (conditions.ok() != null) perf.n100(conditions.ok());
+            if (conditions.meh() != null) perf.n50(conditions.meh());
+            if (conditions.misses() != null) perf.misses(conditions.misses());
+            if (conditions.combo() != null) perf.combo(conditions.combo());
+            if (conditions.fc()) {
+                perf.misses(0);
+                perf.combo(diffAttrRaw.max_combo);
+            }
+
+            var perfAttrRaw = perf.calculate(attr).asOsu();
+            var stateRaw = perf.generateState(attr);
+
+            double accuracy = 100 * RosuFFI.calculateAccuracy(
+                    stateRaw, attr,
+                    isLazer ? RosuFFI.OsuScoreOrigin.WithSliderAcc : RosuFFI.OsuScoreOrigin.Stable
+            );
+
+            final var state = ScoreState.fromRosu(stateRaw);
+            final var perfAttr = PerformanceAttributes.fromRosu(perfAttrRaw);
+            final var mapAttr = BeatmapAnalyzer.calculateDifficulty(osuBeatmap, parsedMods);
+            return new ScoreAttributes(accuracy, state, mapAttr, diffAttr, perfAttr, parsedMods);
+        } catch (Exception e) {
+            throw new CalculationException("Failed to calculate score attributes");
+        }
     }
 }

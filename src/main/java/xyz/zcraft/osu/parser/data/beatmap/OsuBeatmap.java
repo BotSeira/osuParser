@@ -243,8 +243,11 @@ public class OsuBeatmap {
             int effects
     ) {
         public String toTimingPointLine() {
-            return String.format("%d,%f,%d,%d,%d,%d,%d,%d",
-                    time, beatLength, meter, sampleSet, sampleIndex, volume, uninherited, effects);
+            return String.format(
+                    "%d,%f,%d,%d,%d,%d,%d,%d",
+                    time, beatLength, meter, sampleSet,
+                    sampleIndex, volume, uninherited, effects
+            );
         }
     }
 
