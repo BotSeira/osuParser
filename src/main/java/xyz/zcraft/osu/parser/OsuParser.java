@@ -58,26 +58,51 @@ public class OsuParser {
 
     public static PerformanceAttributes getScorePerfAttr(Score score, OsuBeatmap beatmap) throws AnalyzeException {
         try (final RosuFFI.Beatmap rosuBeatmap = new RosuFFI.Beatmap(beatmap.toBeatmapString().getBytes());
+             final RosuFFI.Difficulty diff = new RosuFFI.Difficulty();
              final RosuFFI.Performance perf = new RosuFFI.Performance();
              final RosuFFI.Mods mods = toRosuMods(score.getMods())
         ) {
-            perf.lazer(score.getBuildId() != null);
+            var stats = score.getStatistics();
+            var maximum = score.getMaximumStatistics();
+            boolean lazer = score.getBuildId() != null || stats.containsKey("large_tick_hit")
+                    || stats.containsKey("slider_tail_hit") || stats.containsKey("large_tick_miss")
+                    || stats.containsKey("slider_tail_miss")
+                    || (maximum != null && (maximum.containsKey("large_tick_hit") || maximum.containsKey("slider_tail_hit")));
+            diff.lazer(lazer);
+            diff.mods(mods);
+            var difficulty = diff.calculate(rosuBeatmap);
+            var osu = difficulty.asOsu();
 
+            perf.lazer(lazer);
             perf.mods(mods);
-
+            if (score.getMaxCombo() != null) perf.combo(score.getMaxCombo());
+            Long ticks = sliderHits(score, "large_tick_hit", "large_tick_miss", osu.n_large_ticks);
+            Long tails = sliderHits(score, "slider_tail_hit", "slider_tail_miss", osu.n_sliders);
+            if (ticks != null) perf.largeTickHits(ticks);
+            if (tails != null) perf.sliderEndHits(tails);
             perf.accuracy(score.getAccuracy());
-            perf.n300(score.getStatistics().getOrDefault("great", 0L));
-            perf.n100(score.getStatistics().getOrDefault("ok", 0L));
-            perf.n50(score.getStatistics().getOrDefault("meh", 0L));
-            perf.misses(score.getStatistics().getOrDefault("miss", 0L));
+            perf.n300(stats.getOrDefault("great", 0L));
+            perf.n100(stats.getOrDefault("ok", 0L));
+            perf.n50(stats.getOrDefault("meh", 0L));
+            perf.misses(stats.getOrDefault("miss", 0L));
 
-            var calc = perf.calculate(rosuBeatmap);
+            var calc = perf.calculate(difficulty);
             var rosu = calc.asOsu();
 
             return PerformanceAttributes.fromRosu(rosu);
         } catch (RosuFFI.FFIException e) {
             throw new AnalyzeException("Failed to calculate ScorePerfAttr", e);
         }
+    }
+
+    private static Long sliderHits(Score score, String hitKey, String missKey, int mapTotal) {
+        Long hits = score.getStatistics().get(hitKey);
+        if (hits != null) return hits;
+
+        Long maximum = score.getMaximumStatistics() == null ? null : score.getMaximumStatistics().get(hitKey);
+        Long misses = score.getStatistics().get(missKey);
+        if (misses != null) return Math.max(0L, (maximum == null ? mapTotal : maximum) - misses);
+        return maximum == null ? null : 0L;
     }
 
     public static DifficultyAttributes getBeatmapDiffAttr(OsuBeatmap beatmap, List<Mod> modList) throws AnalyzeException {
