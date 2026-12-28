@@ -27,7 +27,6 @@ import java.util.OptionalInt;
 @SuppressWarnings({"unused", "SpellCheckingInspection"})
 public final class RosuFFI {
     private static final long API_GUARD = 0x697593acafdd88bbL;
-    private static final Arena RESULTS = Arena.ofAuto();
 
     static {
         loadNativeLibrary();
@@ -138,7 +137,7 @@ public final class RosuFFI {
     }
 
     private static MemorySegment keep(MemorySegment value, long size) {
-        MemorySegment copy = RESULTS.allocate(size, 8);
+        MemorySegment copy = Arena.ofAuto().allocate(size, 8);
         MemorySegment.copy(value, 0, copy, 0, size);
         return copy;
     }
@@ -303,12 +302,12 @@ public final class RosuFFI {
 
         private MemorySegment context;
         Service(MemorySegment context) { this.context=context; }
-        final MemorySegment context() {
+        synchronized final MemorySegment context() {
             if(context.equals(MemorySegment.NULL)) throw new IllegalStateException("Service already closed");
             return context;
         }
         abstract void destroy(MemorySegment context);
-        public final void close() { if(!context.equals(MemorySegment.NULL)){ destroy(context); context=MemorySegment.NULL; } }
+        public synchronized final void close() { if(!context.equals(MemorySegment.NULL)){ destroy(context); context=MemorySegment.NULL; } }
     }
 
     public static final class Beatmap extends Service {

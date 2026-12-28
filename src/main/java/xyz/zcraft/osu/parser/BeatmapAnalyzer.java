@@ -11,6 +11,7 @@ import xyz.zcraft.osu.model.Score;
 import xyz.zcraft.osu.parser.data.beatmap.*;
 import xyz.zcraft.osu.parser.exception.AnalyzeException;
 
+import java.nio.charset.StandardCharsets;
 import java.time.Duration;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -70,7 +71,7 @@ public class BeatmapAnalyzer {
         try {
             final String str = osuBeatmap.toWindowedBeatmapString(startTimeMs, endTimeMs);
             try (
-                    desu.life.RosuFFI.Beatmap beatmap = new desu.life.RosuFFI.Beatmap(str.getBytes());
+                    desu.life.RosuFFI.Beatmap beatmap = new desu.life.RosuFFI.Beatmap(str.getBytes(StandardCharsets.UTF_8));
                     desu.life.RosuFFI.Difficulty diff = new desu.life.RosuFFI.Difficulty();
                     desu.life.RosuFFI.Performance performance = new RosuFFI.Performance();
                     RosuFFI.Mods rosuMods = toRosuMods(mods)
@@ -195,6 +196,7 @@ public class BeatmapAnalyzer {
         long previousBpmStartTime = 0;
 
         for (OsuBeatmap.TimingPoint tp : timingPoints) {
+            if (tp.beatLength() <= 0 || !Double.isFinite(tp.beatLength())) continue;
             double currentBpm = Math.round((60000.0 / tp.beatLength()) * 100.0) / 100.0;
 
             if (previousBpm > 0) {
@@ -258,7 +260,7 @@ public class BeatmapAnalyzer {
     }
 
     public static BeatmapSpecs calculateProperties(OsuBeatmap beatmap, List<Mod> modList) throws AnalyzeException {
-        try (final var rosuBeatmap = new RosuFFI.Beatmap(beatmap.toBeatmapString().getBytes());
+        try (final var rosuBeatmap = new RosuFFI.Beatmap(beatmap.toBeatmapString().getBytes(StandardCharsets.UTF_8));
              final var perf = new RosuFFI.Performance();
              final var mods = toRosuMods(modList)
         ) {

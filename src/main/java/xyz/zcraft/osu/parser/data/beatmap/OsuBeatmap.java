@@ -6,6 +6,7 @@ import lombok.Getter;
 import java.awt.*;
 import java.util.LinkedList;
 import java.util.List;
+import java.util.Locale;
 
 @Data
 public class OsuBeatmap {
@@ -244,6 +245,7 @@ public class OsuBeatmap {
     ) {
         public String toTimingPointLine() {
             return String.format(
+                    Locale.ROOT,
                     "%d,%f,%d,%d,%d,%d,%d,%d",
                     time, beatLength, meter, sampleSet,
                     sampleIndex, volume, uninherited, effects

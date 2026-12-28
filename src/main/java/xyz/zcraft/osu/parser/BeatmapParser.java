@@ -7,7 +7,7 @@ import xyz.zcraft.osu.parser.exception.ParseException;
 
 import java.awt.*;
 import java.io.BufferedReader;
-import java.io.FileReader;
+import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.security.MessageDigest;
@@ -36,10 +36,17 @@ public class BeatmapParser {
             String currentSection = "";
             String currentStoryboardSection = "";
 
-            try (BufferedReader reader = new BufferedReader(new FileReader(beatmapPath.toFile()))) {
+            try (BufferedReader reader = Files.newBufferedReader(beatmapPath, StandardCharsets.UTF_8)) {
                 String line;
+                boolean firstLine = true;
 
                 while ((line = reader.readLine()) != null) {
+                    if (firstLine) {
+                        if (line.startsWith("\uFEFF")) {
+                            line = line.substring(1);
+                        }
+                        firstLine = false;
+                    }
                     line = line.trim();
 
                     if (line.startsWith("osu file format v")) {
@@ -156,7 +163,7 @@ class BeatmapFileParser {
             return line;
         }
 
-        if ("//Background and Video events".equals(section) && line.startsWith("0,")) {
+        if (("//Background and Video events".equals(section) || section == null || section.isEmpty()) && line.startsWith("0,")) {
             String[] kv = line.split(",");
             if (kv.length == 5) {
                 beatmap.getBgAndVideoEvents().add(new OsuBeatmap.Event.BackgroundEvent(
@@ -166,7 +173,7 @@ class BeatmapFileParser {
                         parseIntSafe(kv[4])
                 ));
             }
-        } else if ("//Background and Video events".equals(section) && (line.startsWith("1,") || line.startsWith("Video,"))) {
+        } else if (("//Background and Video events".equals(section) || section == null || section.isEmpty()) && (line.startsWith("1,") || line.startsWith("Video,"))) {
             String[] kv = line.split(",");
             if (kv.length == 5) {
                 beatmap.getBgAndVideoEvents().add(new OsuBeatmap.Event.VideoEvent(
@@ -176,7 +183,7 @@ class BeatmapFileParser {
                         parseIntSafe(kv[4])
                 ));
             }
-        } else if ("//Break Periods".equals(section) && (line.startsWith("2,") || line.startsWith("Break,"))) {
+        } else if (("//Break Periods".equals(section) || section == null || section.isEmpty()) && (line.startsWith("2,") || line.startsWith("Break,"))) {
             String[] kv = line.split(",");
             if (kv.length == 3) {
                 beatmap.getBreakEvents().add(new OsuBeatmap.Event.BreakEvent(
@@ -229,11 +236,11 @@ class BeatmapFileParser {
         obj.setRawData(line);
         String[] parts = line.split(",");
 
-        obj.setX(Integer.parseInt(parts[0]));
-        obj.setY(Integer.parseInt(parts[1]));
-        obj.setTime(Long.parseLong(parts[2]));
-        obj.setTypeFlag(Integer.parseInt(parts[3]));
-        obj.setHitSoundFlag(Integer.parseInt(parts[4]));
+        obj.setX(Objects.requireNonNull(parseIntSafe(parts[0]), "Invalid hit object x"));
+        obj.setY(Objects.requireNonNull(parseIntSafe(parts[1]), "Invalid hit object y"));
+        obj.setTime(Objects.requireNonNull(parseLongSafe(parts[2]), "Invalid hit object time"));
+        obj.setTypeFlag(Objects.requireNonNull(parseIntSafe(parts[3]), "Invalid hit object type"));
+        obj.setHitSoundFlag(Objects.requireNonNull(parseIntSafe(parts[4]), "Invalid hit object hitSound"));
 
         obj.setNewCombo((obj.getTypeFlag() & 4) > 0);
 
@@ -249,11 +256,11 @@ class BeatmapFileParser {
                     obj.getControlPoints().add(new HitObject.ControlPoint(Double.parseDouble(coords[0]), Double.parseDouble(coords[1])));
                 }
             }
-            if (parts.length > 6) obj.setSlides(Integer.parseInt(parts[6]));
+            if (parts.length > 6) obj.setSlides(Objects.requireNonNull(parseIntSafe(parts[6]), "Invalid slider slides"));
             if (parts.length > 7) obj.setLength(Double.parseDouble(parts[7]));
         } else if ((obj.getTypeFlag() & 8) > 0) {
             obj.setObjectType(HitObject.ObjectType.SPINNER);
-            obj.setEndTime(Integer.parseInt(parts[5]));
+            obj.setEndTime(Objects.requireNonNull(parseIntSafe(parts[5]), "Invalid spinner endTime"));
         }
 
         beatmap.getHitObjects().add(obj);
@@ -269,16 +276,24 @@ class BeatmapFileParser {
                         parseIntSafe(split, 3, 0),
                         parseIntSafe(split, 4, 0),
                         parseIntSafe(split, 5, 0),
-                        parseIntSafe(split, 6, 0),
+                        parseIntSafe(split, 6, 1),
                         parseIntSafe(split, 7, 0)
                 ));
     }
 
     static void parseColoursLine(OsuBeatmap beatmap, String line) {
-        final String[] kv = line.split(":");
+        final String[] kv = line.split(":", 2);
+        if (kv.length < 2) return;
+        String key = kv[0].trim();
+        if (!key.regionMatches(true, 0, "Combo", 0, "Combo".length())) return;
         final String[] rgb = kv[1].split(",");
+        if (rgb.length < 3) return;
+        Integer r = parseIntSafe(rgb[0]);
+        Integer g = parseIntSafe(rgb[1]);
+        Integer b = parseIntSafe(rgb[2]);
+        if (r == null || g == null || b == null) return;
 
-        Color c = new Color(parseIntSafe(rgb[0]), parseIntSafe(rgb[1]), parseIntSafe(rgb[2]));
+        Color c = new Color(r, g, b);
         beatmap.getColours().add(c);
     }
 
